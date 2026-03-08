@@ -1,0 +1,15 @@
+tab:estadisticas
+introducción
+extracción-y-limpieza-de-datos
+vista-general-del-mercado
+treemap-de-dominancia
+distribuciones-univariadas
+distribución-de-precios
+distribución-de-capitalización-de-mercado
+estadísticas-descriptivas
+concentración-del-mercado
+relación-precio-vs-capitalización-interactivo
+análisis-de-correlaciones
+top-ganadoras-y-perdedoras-del-día
+conclusiones
+referencias
